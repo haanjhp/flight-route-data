@@ -6,8 +6,8 @@
   },
   "airports.csv": {
     "url": "https://vrs-standing-data.adsb.lol/airports.csv",
-    "etag": "W/\"6ab02a7f-261c1f\"",
-    "lastModified": "Sun, 20 Sep 2026 18:48:31 GMT"
+    "etag": "W/\"6ab02a82-261c1f\"",
+    "lastModified": "Sun, 20 Sep 2026 18:48:34 GMT"
   },
   "airlines.csv": {
     "url": "https://raw.githubusercontent.com/vradarserver/standing-data/main/airlines/schema-01/airlines.csv",
