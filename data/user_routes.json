@@ -1,499 +1,450 @@
 [
   {
-    "flightNumber": "7C0034M",
-    "from": "ICN",
-    "to": "HIN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0035M",
-    "from": "HIN",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0091F",
-    "from": "GMP",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
-  },
-  {
     "flightNumber": "7C0092F",
     "from": "ICN",
     "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0093F",
     "from": "ICN",
     "to": "GMP",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C0094F",
-    "from": "ICN",
-    "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C0096F",
-    "from": "ICN",
-    "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0101",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 85,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 99,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0102",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 56,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0103",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 37,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 51,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0104",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 91,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0105",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 91,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 108,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0106",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0107",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 119,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0108",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 85,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0109",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 86,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0110",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 90,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 112,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0111",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 57,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 59,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0112",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 64,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 59,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0113",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 91,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0114",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 81,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0114",
-    "from": "CJU",
-    "to": "TAE",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C0114",
-    "from": "TAE",
-    "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 113,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0115",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 100,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0116",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 47,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0117",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 73,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0118",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 100,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 97,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0119",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 83,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0120",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 102,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0121",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 53,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 59,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0122",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 71,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0123",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 93,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0124",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 54,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 60,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0125",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 79,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 87,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0125",
     "from": "GMP",
     "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0126",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 80,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0127",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 31,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 87,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0128",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 91,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0129",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 97,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0130",
     "from": "CJU",
     "to": "GMP",
     "observationCount": 88,
     "lastSeenMonth": "2026-12"
   },
   {
+    "flightNumber": "7C0129",
+    "from": "GMP",
+    "to": "CJU",
+    "observationCount": 109,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0130",
+    "from": "CJU",
+    "to": "GMP",
+    "observationCount": 97,
+    "lastSeenMonth": "2026-12"
+  },
+  {
     "flightNumber": "7C0131",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 115,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 141,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0132",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 96,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 90,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0133",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 62,
+    "observationCount": 54,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0134",
+    "from": "CJU",
+    "to": "CJU",
+    "observationCount": 3,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0134",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 89,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 98,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0135",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 79,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0136",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 32,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 101,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0137",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 99,
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0137",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0138",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 104,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0138",
-    "from": "CJU",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0139",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 99,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 108,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0140",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 89,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 109,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0141",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 96,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 86,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0142",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0142",
-    "from": "CJU",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0151",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 100,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 95,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0152",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 96,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0153",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 100,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 92,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0154",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0155",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 81,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 97,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0156",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 53,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 50,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0157",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 57,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 46,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0158",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 87,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 92,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0161",
+    "from": "ICN",
+    "to": "CJU",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0166",
     "from": "CJU",
     "to": "ICN",
-    "observationCount": 28,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 47,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0167",
     "from": "ICN",
     "to": "CJU",
-    "observationCount": 30,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 47,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0168",
+    "from": "CJU",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0171",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 21,
+    "observationCount": 24,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0172",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 21,
+    "observationCount": 24,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0173",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0174",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 31,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0175",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0176",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 3,
+    "observationCount": 4,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "7C0180",
+    "from": "CJU",
+    "to": "ICN",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0184",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 12,
+    "observationCount": 25,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0184",
+    "from": "CJU",
+    "to": "ICN",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
@@ -501,2078 +452,1889 @@
     "from": "GMP",
     "to": "CJU",
     "observationCount": 43,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0186",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 39,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 26,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0187",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 9,
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0188",
+    "from": "CJU",
+    "to": "ICN",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0190",
     "from": "CJU",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "7C0191",
+    "from": "GMP",
+    "to": "CJU",
+    "observationCount": 6,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0192",
+    "from": "CJU",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0192",
     "from": "CJU",
     "to": "ICN",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "7C0193",
+    "from": "GMP",
+    "to": "CJU",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0194",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "7C0194",
-    "from": "CJU",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C0211",
-    "from": "CJJ",
+    "flightNumber": "7C0195",
+    "from": "GMP",
     "to": "CJU",
-    "observationCount": 46,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "7C0212",
+    "flightNumber": "7C0196",
     "from": "CJU",
-    "to": "CJJ",
-    "observationCount": 46,
-    "lastSeenMonth": "2026-10"
+    "to": "GMP",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0213",
     "from": "CJJ",
     "to": "CJU",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 118,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0214",
     "from": "CJU",
     "to": "CJJ",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0225",
-    "from": "CJJ",
-    "to": "CJU",
-    "observationCount": 31,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C0226",
-    "from": "CJU",
-    "to": "CJJ",
-    "observationCount": 31,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 118,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0227",
     "from": "CJJ",
     "to": "CJU",
-    "observationCount": 100,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 109,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0228",
     "from": "CJU",
     "to": "CJJ",
-    "observationCount": 100,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 109,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0301",
     "from": "KWJ",
     "to": "CJU",
-    "observationCount": 75,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 99,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0302",
     "from": "CJU",
     "to": "KWJ",
-    "observationCount": 75,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 99,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0305",
     "from": "KWJ",
     "to": "CJU",
-    "observationCount": 117,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0306",
     "from": "CJU",
     "to": "KWJ",
-    "observationCount": 117,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0501",
     "from": "PUS",
     "to": "CJU",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 101,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0502",
     "from": "CJU",
     "to": "PUS",
-    "observationCount": 43,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 51,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0503",
     "from": "PUS",
     "to": "CJU",
-    "observationCount": 90,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 113,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0504",
     "from": "CJU",
     "to": "PUS",
-    "observationCount": 83,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0505",
     "from": "PUS",
     "to": "CJU",
-    "observationCount": 84,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 93,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0506",
     "from": "CJU",
     "to": "PUS",
-    "observationCount": 102,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 122,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0507",
     "from": "PUS",
     "to": "CJU",
-    "observationCount": 117,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0508",
     "from": "CJU",
     "to": "PUS",
-    "observationCount": 84,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 88,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0509",
     "from": "PUS",
     "to": "CJU",
-    "observationCount": 95,
+    "observationCount": 89,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0509",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0510",
     "from": "CJU",
     "to": "PUS",
-    "observationCount": 93,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0511",
     "from": "PUS",
     "to": "CJU",
-    "observationCount": 34,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 37,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0512",
     "from": "CJU",
     "to": "PUS",
     "observationCount": 93,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0513",
     "from": "PUS",
     "to": "CJU",
     "observationCount": 93,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0514",
     "from": "CJU",
     "to": "PUS",
-    "observationCount": 118,
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C0522M",
+    "from": "TNA",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "7C0523M",
+    "from": "ICN",
+    "to": "TNA",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0538M",
     "from": "HIN",
     "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C0539M",
-    "from": "ICN",
-    "to": "HIN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C0702",
     "from": "CJU",
     "to": "TAE",
-    "observationCount": 86,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0705",
     "from": "TAE",
     "to": "CJU",
-    "observationCount": 88,
+    "observationCount": 97,
     "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0706",
     "from": "CJU",
     "to": "TAE",
-    "observationCount": 86,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 101,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0711",
     "from": "TAE",
     "to": "CJU",
-    "observationCount": 84,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "7C0766D",
+    "flightNumber": "7C0767D",
     "from": "ANC",
     "to": "CTS",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 6,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "7C0766D",
+    "flightNumber": "7C0767D",
     "from": "BFI",
     "to": "ANC",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C0766D",
-    "from": "CTS",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0904",
     "from": "PUS",
     "to": "GMP",
-    "observationCount": 117,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 122,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C0907",
     "from": "GMP",
     "to": "PUS",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 139,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "7C0999F",
-    "from": "GMP",
-    "to": "ICN",
+    "flightNumber": "7C0908",
+    "from": "PUS",
+    "to": "GMP",
     "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1101",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 99,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1102",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 99,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1103",
     "from": "ICN",
     "to": "NRT",
     "observationCount": 103,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1104",
     "from": "NRT",
     "to": "ICN",
     "observationCount": 103,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1105",
-    "from": "ICN",
-    "to": "NRT",
-    "observationCount": 32,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1106",
-    "from": "NRT",
-    "to": "ICN",
-    "observationCount": 32,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1107",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 68,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1108",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 68,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1109",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 90,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1110",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 90,
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C1110",
+    "from": "NRT",
+    "to": "NRT",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C1125",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 27,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 57,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1126",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 27,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 57,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1129",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 40,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1130",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 40,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1151",
     "from": "PUS",
     "to": "NRT",
-    "observationCount": 118,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1152",
     "from": "NRT",
     "to": "PUS",
-    "observationCount": 118,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1153",
-    "from": "PUS",
-    "to": "NRT",
-    "observationCount": 42,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1154",
-    "from": "NRT",
-    "to": "PUS",
-    "observationCount": 42,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1155",
     "from": "PUS",
     "to": "NRT",
-    "observationCount": 54,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 109,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1156",
     "from": "NRT",
     "to": "PUS",
-    "observationCount": 54,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 109,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1163",
     "from": "PUS",
     "to": "NRT",
-    "observationCount": 32,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 31,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1164",
     "from": "NRT",
     "to": "PUS",
-    "observationCount": 32,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1171",
-    "from": "ICN",
-    "to": "NRT",
-    "observationCount": 38,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1172",
-    "from": "NRT",
-    "to": "ICN",
-    "observationCount": 38,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1175",
-    "from": "ICN",
-    "to": "NRT",
-    "observationCount": 41,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1176",
-    "from": "NRT",
-    "to": "ICN",
-    "observationCount": 41,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 31,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1181",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 58,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1182",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 58,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1183",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 51,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1184",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 51,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 91,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1187",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 60,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1188",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 60,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1201",
     "from": "ICN",
     "to": "NGO",
-    "observationCount": 84,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 95,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1202",
     "from": "NGO",
     "to": "ICN",
-    "observationCount": 84,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 95,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1203",
     "from": "ICN",
     "to": "NGO",
-    "observationCount": 70,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 83,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1204",
     "from": "NGO",
     "to": "ICN",
-    "observationCount": 70,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1281",
-    "from": "ICN",
-    "to": "NGO",
-    "observationCount": 19,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1282",
-    "from": "NGO",
-    "to": "ICN",
-    "observationCount": 19,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 83,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1301",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 85,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1301A",
-    "from": "ICN",
-    "to": "KIX",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 95,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1302",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 88,
+    "observationCount": 95,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C1303",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 3,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C1303",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 83,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 101,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1304",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 83,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 101,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1305",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1306",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1307",
-    "from": "ICN",
-    "to": "KIX",
-    "observationCount": 37,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1308",
-    "from": "KIX",
-    "to": "ICN",
-    "observationCount": 37,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1315",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 58,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 112,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1316",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 58,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 112,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1325",
     "from": "GMP",
     "to": "KIX",
-    "observationCount": 97,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1326",
-    "from": "CJJ",
-    "to": "GMP",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1326",
-    "from": "KIX",
-    "to": "CJJ",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 113,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1326",
     "from": "KIX",
     "to": "GMP",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 113,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1327",
     "from": "GMP",
     "to": "KIX",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 113,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1328",
     "from": "KIX",
     "to": "GMP",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 104,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1351",
     "from": "PUS",
     "to": "KIX",
-    "observationCount": 106,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 112,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1352",
     "from": "KIX",
     "to": "PUS",
-    "observationCount": 106,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 112,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1353",
     "from": "PUS",
     "to": "KIX",
-    "observationCount": 131,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 114,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1354",
     "from": "KIX",
     "to": "PUS",
-    "observationCount": 131,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 114,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1355",
     "from": "PUS",
     "to": "KIX",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 38,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1356",
     "from": "KIX",
     "to": "PUS",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 38,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1391",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 99,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 112,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1392",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 99,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 112,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1393",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 85,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 103,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1394",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 85,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1395",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 103,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1395",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 103,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1396",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1396A",
-    "from": "KIX",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 114,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1401",
     "from": "ICN",
     "to": "FUK",
-    "observationCount": 88,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1402",
     "from": "FUK",
     "to": "ICN",
-    "observationCount": 88,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1403",
     "from": "ICN",
     "to": "FUK",
     "observationCount": 98,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1404",
     "from": "FUK",
     "to": "ICN",
     "observationCount": 98,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1405",
     "from": "ICN",
     "to": "FUK",
-    "observationCount": 86,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1406",
     "from": "FUK",
     "to": "ICN",
-    "observationCount": 86,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1407",
     "from": "ICN",
     "to": "FUK",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1408",
     "from": "FUK",
     "to": "ICN",
-    "observationCount": 94,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1451",
     "from": "PUS",
     "to": "FUK",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 87,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1452",
     "from": "FUK",
     "to": "PUS",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 87,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1453",
     "from": "PUS",
     "to": "FUK",
-    "observationCount": 109,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1454",
     "from": "FUK",
     "to": "PUS",
-    "observationCount": 109,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1471",
     "from": "ICN",
     "to": "FUK",
-    "observationCount": 36,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 21,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1472",
     "from": "FUK",
     "to": "ICN",
-    "observationCount": 36,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 21,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1477",
     "from": "ICN",
     "to": "FUK",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1478",
     "from": "FUK",
     "to": "ICN",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1501",
     "from": "ICN",
     "to": "CTS",
-    "observationCount": 37,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 39,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1502",
     "from": "CTS",
     "to": "ICN",
-    "observationCount": 37,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 39,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1503",
     "from": "ICN",
     "to": "CTS",
-    "observationCount": 83,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 108,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1504",
     "from": "CTS",
     "to": "ICN",
-    "observationCount": 84,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 111,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C1513",
+    "from": "ICN",
+    "to": "HKD",
+    "observationCount": 43,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C1514",
+    "from": "HKD",
+    "to": "ICN",
+    "observationCount": 43,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1551",
     "from": "PUS",
     "to": "CTS",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 34,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1552",
     "from": "CTS",
     "to": "PUS",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 34,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1601",
     "from": "ICN",
     "to": "FSZ",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 104,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1602",
     "from": "FSZ",
     "to": "ICN",
-    "observationCount": 101,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 104,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1603",
     "from": "ICN",
     "to": "FSZ",
-    "observationCount": 92,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 97,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1604",
     "from": "FSZ",
     "to": "ICN",
-    "observationCount": 92,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1611",
-    "from": "ICN",
-    "to": "HIJ",
-    "observationCount": 38,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1612",
-    "from": "HIJ",
-    "to": "ICN",
-    "observationCount": 38,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 97,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1615",
     "from": "ICN",
     "to": "HIJ",
-    "observationCount": 80,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1615A",
-    "from": "ICN",
-    "to": "HIJ",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1616",
     "from": "HIJ",
     "to": "ICN",
-    "observationCount": 82,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1617",
     "from": "ICN",
     "to": "HIJ",
-    "observationCount": 61,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 100,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1618",
     "from": "HIJ",
     "to": "ICN",
-    "observationCount": 61,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 100,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1621",
     "from": "ICN",
     "to": "UKB",
-    "observationCount": 82,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1622",
     "from": "UKB",
     "to": "ICN",
-    "observationCount": 82,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1673",
-    "from": "ICN",
-    "to": "HIJ",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1674",
-    "from": "HIJ",
-    "to": "ICN",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1701",
-    "from": "ICN",
-    "to": "MYJ",
-    "observationCount": 30,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1702",
-    "from": "MYJ",
-    "to": "ICN",
-    "observationCount": 30,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1703",
     "from": "ICN",
     "to": "MYJ",
-    "observationCount": 90,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 88,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1704",
     "from": "MYJ",
     "to": "ICN",
-    "observationCount": 90,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 88,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1721",
     "from": "ICN",
     "to": "MYJ",
-    "observationCount": 58,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 113,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1722",
     "from": "MYJ",
     "to": "ICN",
-    "observationCount": 58,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1771",
-    "from": "ICN",
-    "to": "MYJ",
-    "observationCount": 21,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1772",
-    "from": "MYJ",
-    "to": "ICN",
-    "observationCount": 21,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 113,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1801",
     "from": "ICN",
     "to": "OKA",
-    "observationCount": 74,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1802",
     "from": "OKA",
     "to": "ICN",
-    "observationCount": 74,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1811",
     "from": "ICN",
     "to": "OIT",
-    "observationCount": 57,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 93,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1812",
     "from": "OIT",
     "to": "ICN",
-    "observationCount": 57,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 93,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1823",
     "from": "ICN",
     "to": "KOJ",
-    "observationCount": 51,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 89,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C1824",
     "from": "KOJ",
     "to": "ICN",
-    "observationCount": 51,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C1893",
-    "from": "ICN",
-    "to": "KOJ",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C1894",
-    "from": "KOJ",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 89,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2103",
     "from": "ICN",
     "to": "MNL",
-    "observationCount": 91,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 98,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2104",
     "from": "MNL",
     "to": "ICN",
-    "observationCount": 164,
+    "observationCount": 177,
     "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2107",
     "from": "ICN",
     "to": "CRK",
-    "observationCount": 148,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 175,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2107A",
+    "from": "ICN",
+    "to": "CRK",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2108",
     "from": "CRK",
     "to": "ICN",
-    "observationCount": 87,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 108,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2113",
     "from": "ICN",
     "to": "CEB",
-    "observationCount": 153,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 163,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2114",
     "from": "CEB",
     "to": "ICN",
-    "observationCount": 90,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 102,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2125",
     "from": "ICN",
     "to": "TAG",
-    "observationCount": 156,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 155,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2126",
     "from": "TAG",
     "to": "ICN",
-    "observationCount": 95,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2157",
     "from": "PUS",
     "to": "TAG",
-    "observationCount": 141,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 145,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2158",
     "from": "TAG",
     "to": "PUS",
-    "observationCount": 79,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 76,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2163",
+    "from": "PUS",
+    "to": "MNL",
+    "observationCount": 26,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2164",
+    "from": "MNL",
+    "to": "PUS",
+    "observationCount": 14,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2187",
+    "from": "ICN",
+    "to": "CRK",
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2188",
+    "from": "CRK",
+    "to": "ICN",
+    "observationCount": 10,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2201",
     "from": "ICN",
     "to": "HAN",
-    "observationCount": 126,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 179,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2202",
     "from": "HAN",
     "to": "ICN",
-    "observationCount": 121,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2211",
     "from": "ICN",
     "to": "DAD",
-    "observationCount": 89,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 107,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2212",
     "from": "DAD",
     "to": "ICN",
-    "observationCount": 92,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2217",
+    "from": "ICN",
+    "to": "DAD",
+    "observationCount": 54,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2218",
+    "from": "DAD",
+    "to": "ICN",
+    "observationCount": 34,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2237",
     "from": "CJU",
     "to": "DAD",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2238",
     "from": "DAD",
     "to": "CJU",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 9,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2303",
     "from": "ICN",
     "to": "CXR",
-    "observationCount": 143,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 144,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2304",
     "from": "CXR",
     "to": "ICN",
-    "observationCount": 85,
-    "lastSeenMonth": "2026-12"
+    "observationCount": 84,
+    "lastSeenMonth": "2027-01"
   },
   {
     "flightNumber": "7C2315",
     "from": "ICN",
     "to": "PQC",
-    "observationCount": 85,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 102,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2316",
     "from": "PQC",
     "to": "ICN",
-    "observationCount": 141,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 179,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2401",
     "from": "ICN",
     "to": "VTE",
-    "observationCount": 152,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 201,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2402",
     "from": "VTE",
     "to": "ICN",
-    "observationCount": 123,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 119,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2483",
+    "from": "PUS",
+    "to": "VTE",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2503",
     "from": "ICN",
     "to": "BKK",
-    "observationCount": 103,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 68,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2504",
     "from": "BKK",
     "to": "ICN",
     "observationCount": 71,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2515",
     "from": "ICN",
     "to": "CNX",
-    "observationCount": 71,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 79,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2516",
     "from": "CNX",
     "to": "ICN",
-    "observationCount": 121,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 123,
+    "lastSeenMonth": "2027-01"
+  },
+  {
+    "flightNumber": "7C2531",
+    "from": "CJU",
+    "to": "BKK",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C2532",
+    "from": "BKK",
+    "to": "CJU",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2551",
     "from": "PUS",
     "to": "BKK",
-    "observationCount": 75,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C2552",
-    "from": "BKK",
-    "to": "DAD",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 77,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2552",
     "from": "BKK",
     "to": "PUS",
-    "observationCount": 133,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C2552",
-    "from": "DAD",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C2603",
-    "from": "ICN",
-    "to": "BKI",
-    "observationCount": 29,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C2604",
-    "from": "BKI",
-    "to": "ICN",
-    "observationCount": 52,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 122,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2605",
     "from": "ICN",
     "to": "BKI",
-    "observationCount": 51,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 117,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2606",
     "from": "BKI",
     "to": "ICN",
-    "observationCount": 33,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 73,
+    "lastSeenMonth": "2027-01"
   },
   {
     "flightNumber": "7C2623",
     "from": "ICN",
     "to": "SIN",
-    "observationCount": 129,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 182,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2624",
     "from": "SIN",
     "to": "ICN",
-    "observationCount": 104,
+    "observationCount": 114,
     "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2641",
     "from": "PUS",
     "to": "SIN",
-    "observationCount": 49,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 99,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C2642",
     "from": "SIN",
     "to": "PUS",
-    "observationCount": 79,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 155,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "7C2661",
-    "from": "PUS",
-    "to": "SIN",
-    "observationCount": 38,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C2662",
-    "from": "SIN",
-    "to": "PUS",
-    "observationCount": 78,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C3211",
+    "flightNumber": "7C2701",
     "from": "ICN",
-    "to": "SPN",
-    "observationCount": 46,
-    "lastSeenMonth": "2026-10"
+    "to": "BTH",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "7C3212",
-    "from": "SPN",
+    "flightNumber": "7C2702",
+    "from": "BTH",
     "to": "ICN",
-    "observationCount": 26,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C3217",
     "from": "ICN",
     "to": "SPN",
-    "observationCount": 57,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 89,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C3218",
     "from": "SPN",
     "to": "ICN",
-    "observationCount": 35,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C3291",
-    "from": "ICN",
-    "to": "SPN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C3292",
-    "from": "SPN",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 52,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C5203",
     "from": "ICN",
     "to": "UBN",
-    "observationCount": 39,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 42,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C5204",
     "from": "UBN",
     "to": "ICN",
-    "observationCount": 40,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C5257",
-    "from": "PUS",
-    "to": "UBN",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C5258",
-    "from": "UBN",
-    "to": "PUS",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 42,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C5303",
     "from": "ICN",
     "to": "DPS",
-    "observationCount": 121,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 149,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C5304",
     "from": "DPS",
     "to": "ICN",
-    "observationCount": 211,
+    "observationCount": 255,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "7C6001",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C6001",
     "from": "ICN",
     "to": "MFM",
-    "observationCount": 80,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 93,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6002",
     "from": "MFM",
     "to": "ICN",
-    "observationCount": 81,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 94,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6013",
     "from": "ICN",
     "to": "HKG",
-    "observationCount": 84,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 96,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6014",
     "from": "HKG",
     "to": "ICN",
-    "observationCount": 150,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 174,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6101",
     "from": "ICN",
     "to": "TPE",
-    "observationCount": 88,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 96,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6102",
     "from": "TPE",
     "to": "ICN",
-    "observationCount": 88,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 96,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6121",
     "from": "GMP",
     "to": "KHH",
-    "observationCount": 20,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 45,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6122",
     "from": "KHH",
     "to": "GMP",
-    "observationCount": 20,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C6123",
-    "from": "GMP",
-    "to": "KHH",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C6124",
-    "from": "KHH",
-    "to": "GMP",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 45,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6151",
     "from": "PUS",
     "to": "TPE",
-    "observationCount": 109,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 117,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6152",
     "from": "TPE",
     "to": "PUS",
-    "observationCount": 109,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C6153",
-    "from": "PUS",
-    "to": "TPE",
-    "observationCount": 46,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C6154",
-    "from": "TPE",
-    "to": "PUS",
-    "observationCount": 46,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 117,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6163",
     "from": "PUS",
     "to": "TPE",
-    "observationCount": 51,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 100,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6164",
     "from": "TPE",
     "to": "PUS",
-    "observationCount": 51,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 97,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6255",
     "from": "PUS",
     "to": "KHH",
-    "observationCount": 108,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C6256",
     "from": "KHH",
     "to": "PUS",
-    "observationCount": 108,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8133",
-    "from": "CJU",
-    "to": "PEK",
-    "observationCount": 32,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C8134",
-    "from": "PEK",
-    "to": "CJU",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8135",
     "from": "CJU",
     "to": "PKX",
-    "observationCount": 61,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 56,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8136",
     "from": "PKX",
     "to": "CJU",
-    "observationCount": 61,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 56,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8253",
     "from": "PUS",
     "to": "DYG",
-    "observationCount": 73,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 49,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8254",
     "from": "DYG",
     "to": "PUS",
-    "observationCount": 73,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 49,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8351",
     "from": "PUS",
     "to": "PVG",
-    "observationCount": 93,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 115,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8352",
     "from": "PVG",
     "to": "PUS",
-    "observationCount": 148,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 183,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8401",
     "from": "ICN",
     "to": "TAO",
-    "observationCount": 89,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8402",
     "from": "TAO",
     "to": "ICN",
-    "observationCount": 89,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 105,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8403",
     "from": "ICN",
     "to": "TAO",
-    "observationCount": 35,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8403A",
-    "from": "ICN",
-    "to": "TAO",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 62,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8404",
     "from": "TAO",
     "to": "ICN",
-    "observationCount": 61,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8405",
-    "from": "ICN",
-    "to": "TAO",
-    "observationCount": 43,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C8406",
-    "from": "TAO",
-    "to": "ICN",
-    "observationCount": 76,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C8407",
-    "from": "ICN",
-    "to": "TAO",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8408",
-    "from": "TAO",
-    "to": "ICN",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 109,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8501",
     "from": "ICN",
     "to": "WEH",
-    "observationCount": 83,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8502",
     "from": "WEH",
     "to": "ICN",
-    "observationCount": 83,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 106,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8503",
     "from": "ICN",
     "to": "WEH",
-    "observationCount": 61,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 48,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8504",
     "from": "WEH",
     "to": "ICN",
-    "observationCount": 61,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 48,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8611",
     "from": "ICN",
     "to": "KWL",
-    "observationCount": 102,
+    "observationCount": 56,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C8612",
     "from": "KWL",
     "to": "ICN",
-    "observationCount": 50,
+    "observationCount": 30,
     "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8631",
-    "from": "TAE",
-    "to": "KWL",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-10"
   },
   {
     "flightNumber": "7C8632",
     "from": "KWL",
     "to": "TAE",
-    "observationCount": 20,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8651",
-    "from": "PUS",
-    "to": "KWL",
-    "observationCount": 64,
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C8652",
     "from": "KWL",
     "to": "PUS",
-    "observationCount": 44,
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C8653",
     "from": "PUS",
     "to": "KWL",
-    "observationCount": 29,
+    "observationCount": 49,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C8654",
     "from": "KWL",
     "to": "PUS",
-    "observationCount": 20,
+    "observationCount": 27,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C8745",
     "from": "TAE",
     "to": "KWL",
-    "observationCount": 40,
+    "observationCount": 34,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C8746",
     "from": "KWL",
     "to": "TAE",
-    "observationCount": 25,
+    "observationCount": 28,
     "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8801",
-    "from": "ICN",
-    "to": "SJW",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C8802",
-    "from": "SJW",
-    "to": "ICN",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
   },
   {
     "flightNumber": "7C8841",
     "from": "TAE",
     "to": "SJW",
-    "observationCount": 19,
+    "observationCount": 8,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "7C8842",
     "from": "SJW",
     "to": "TAE",
-    "observationCount": 30,
+    "observationCount": 13,
     "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "7C8851",
-    "from": "PUS",
-    "to": "SJW",
-    "observationCount": 17,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "7C8852",
-    "from": "SJW",
-    "to": "PUS",
-    "observationCount": 17,
-    "lastSeenMonth": "2026-10"
   },
   {
     "flightNumber": "7C8901",
     "from": "ICN",
     "to": "JMU",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8902",
     "from": "JMU",
     "to": "ICN",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8903",
     "from": "ICN",
     "to": "YNJ",
-    "observationCount": 57,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 78,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8904",
     "from": "YNJ",
     "to": "ICN",
-    "observationCount": 57,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 78,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8905",
     "from": "ICN",
     "to": "HRB",
-    "observationCount": 31,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 39,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "7C8906",
     "from": "HRB",
     "to": "ICN",
-    "observationCount": 31,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 39,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "AIR02",
+    "from": "GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "AIR02",
+    "from": "PUS",
+    "to": "GMP",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C101",
     "from": "GMP",
     "to": "GMP",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C109A",
+    "flightNumber": "C107",
+    "from": "GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C107",
+    "from": "PUS",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C109",
     "from": "GMP",
     "to": "GMP",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C109C",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C109C",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C1101",
+    "flightNumber": "C1107",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1107A",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C1109",
     "from": "ICN",
-    "to": "NRT",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "to": "ICN",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C1171",
+    "flightNumber": "C1125",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C1183",
+    "flightNumber": "C1181",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1187",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C119",
     "from": "GMP",
     "to": "TAE",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C119",
     "from": "TAE",
     "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C127",
+    "flightNumber": "C119A",
     "from": "GMP",
+    "to": "TAE",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C119A",
+    "from": "TAE",
     "to": "GMP",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C1201",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C123",
+    "from": "BKK",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C123",
+    "from": "GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C123",
+    "from": "PUS",
+    "to": "BKK",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C123A",
+    "from": "GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C123A",
+    "from": "TAE",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C123C",
+    "from": "BKK",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C123C",
+    "from": "GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C123C",
+    "from": "PUS",
+    "to": "BKK",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "C129",
     "from": "GMP",
     "to": "GMP",
     "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C1301",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1303",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C1305",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1307",
-    "from": "ICN",
-    "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1315",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
@@ -2580,68 +2342,75 @@
     "from": "GMP",
     "to": "TAE",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C131A",
     "from": "TAE",
     "to": "GMP",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C131A",
-    "from": "TAE",
+    "flightNumber": "C131C",
+    "from": "GMP",
     "to": "TAE",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1325C",
-    "from": "GMP",
-    "to": "KIX",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1325C",
-    "from": "KIX",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C137A",
-    "from": "GMP",
-    "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1391A",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1393A",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1395A",
-    "from": "ICN",
-    "to": "KIX",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C1395A",
+    "flightNumber": "C1325",
+    "from": "GMP",
+    "to": "KIX",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1325",
+    "from": "KIX",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1391",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C1393",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C1395",
+    "from": "ICN",
+    "to": "KIX",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1395",
     "from": "KIX",
     "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C139A",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1401",
+    "from": "ICN",
+    "to": "ICN",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
@@ -2649,64 +2418,99 @@
     "flightNumber": "C1403",
     "from": "ICN",
     "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C1453B",
+    "from": "DH( GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1453B",
+    "from": "PUS",
+    "to": "GMP)",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1501",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1513",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C151A",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C155A",
+    "from": "GMP",
+    "to": "GMP",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C1403A",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1405",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1503",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1601",
+    "flightNumber": "C1603",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C1611",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C1615",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C1701",
+    "flightNumber": "C1617",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C1703",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C171",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "C1721",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C173",
+    "from": "GMP",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C1801",
@@ -2720,161 +2524,91 @@
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C185A",
-    "from": "GMP",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "flightNumber": "C187",
+    "from": "CJU",
+    "to": "CJU",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C185B",
-    "from": "GMP",
-    "to": "PUS",
+    "flightNumber": "C2103",
+    "from": "ICN",
+    "to": "MNL",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C185B",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C2103",
     "from": "MNL",
     "to": "ICN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C2113",
     "from": "CEB",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C2113",
     "from": "ICN",
     "to": "CEB",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C2113B",
-    "from": "CEB",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C2113B",
+    "flightNumber": "C2125",
     "from": "ICN",
-    "to": "CEB",
+    "to": "TAG",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C2125",
+    "from": "TAG",
+    "to": "ICN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C2201",
     "from": "HAN",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "C2201",
     "from": "ICN",
     "to": "HAN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C2211",
+    "flightNumber": "C2217B",
     "from": "DAD",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C2211",
-    "from": "ICN",
-    "to": "DAD",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C2315",
-    "from": "ICN",
-    "to": "PQC",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C2315",
-    "from": "PQC",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C2401",
-    "from": "ICN",
-    "to": "VTE",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C2401",
-    "from": "VTE",
+    "flightNumber": "C2303B",
+    "from": "CXR",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C2401A",
+    "flightNumber": "C2303B",
     "from": "ICN",
-    "to": "VTE",
+    "to": "CXR",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C2401A",
-    "from": "VTE",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C2503G",
-    "from": "BKK",
-    "to": "PUS",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C2503G",
-    "from": "ICN",
-    "to": "BKK",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C2503G",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "C2504",
-    "from": "BKK",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C2552A",
@@ -2888,70 +2622,91 @@
     "from": "ICN",
     "to": "SIN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "C2623",
     "from": "SIN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "C2623C",
+    "flightNumber": "C2623A",
     "from": "ICN",
     "to": "SIN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C2623C",
+    "flightNumber": "C2623A",
     "from": "SIN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C3211C",
-    "from": "ICN",
-    "to": "SPN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C3211C",
-    "from": "SPN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C3212",
-    "from": "DH( ICN",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C3217A",
+    "flightNumber": "C3217",
     "from": "ICN",
     "to": "SPN",
     "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C511B",
-    "from": "GMP",
-    "to": "PUS",
+    "flightNumber": "C3217",
+    "from": "SPN",
+    "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C5303",
+    "from": "DPS",
+    "to": "ICN",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C5303",
+    "from": "ICN",
+    "to": "DPS",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "C6001",
     "from": "ICN",
     "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C6013",
+    "from": "HKG",
+    "to": "ICN",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C6013",
+    "from": "ICN",
+    "to": "HKG",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "C6101",
+    "from": "ICN",
+    "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C6121",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "C6151",
@@ -2961,32 +2716,32 @@
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "C8401",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "C8401A",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
     "flightNumber": "C8501",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "C8503",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C8903",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C8905",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "C907A",
@@ -3010,171 +2765,115 @@
     "lastSeenMonth": "2026-11"
   },
   {
+    "flightNumber": "C907B",
+    "from": "GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C907B",
+    "from": "PUS",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "C907B",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
     "flightNumber": "DHBX8045",
     "from": "GMP",
     "to": "PUS",
-    "observationCount": 6,
+    "observationCount": 5,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "DHBX8047",
     "from": "GMP",
     "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "DHBX8051",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 7,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "DHBX8053",
     "from": "GMP",
     "to": "PUS",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 11,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "DHBX8056",
     "from": "PUS",
     "to": "GMP",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 26,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "DHBX8057",
     "from": "GMP",
     "to": "PUS",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "DHBX8068",
+    "flightNumber": "DHBX8064",
     "from": "PUS",
     "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "DHBX8070",
     "from": "PUS",
     "to": "GMP",
-    "observationCount": 5,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "DHBX8804",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8806",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8807",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 5,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8811",
-    "from": "GMP",
+    "flightNumber": "DHBX8768",
+    "from": "CJU",
     "to": "PUS",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "DHBX8813",
+    "flightNumber": "DHKE1815",
     "from": "GMP",
     "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8816",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8817",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8818",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8819",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHBX8822",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHKE1814",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "DHKE1828",
     "from": "PUS",
     "to": "GMP",
-    "observationCount": 2,
+    "observationCount": 4,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "DHKE1830",
+    "flightNumber": "DHKE1836",
     "from": "PUS",
     "to": "GMP",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "DHKE1835",
+    "flightNumber": "DHVAN204",
     "from": "GMP",
-    "to": "PUS",
+    "to": "CJJ",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHTW925",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "DHVAN206",
     "from": "GMP",
     "to": "CJJ",
-    "observationCount": 4,
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
@@ -3199,130 +2898,74 @@
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "DHVAN293",
-    "from": "PUS",
-    "to": "TAE",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHVAN308F",
-    "from": "TAE",
-    "to": "PUS",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
     "flightNumber": "DHVAN712",
     "from": "CJJ",
     "to": "GMP",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F034M",
+    "from": "ICN",
+    "to": "HIN",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "DHVAN715",
+    "flightNumber": "F101",
     "from": "GMP",
-    "to": "CJJ",
+    "to": "GMP",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F105",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F109A",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1103",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1107",
+    "from": "ICN",
+    "to": "ICN",
     "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "DHVAN752",
-    "from": "CJJ",
-    "to": "GMP",
-    "observationCount": 5,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "DHVAN832",
-    "from": "CJJ",
-    "to": "GMP",
+    "flightNumber": "F1109",
+    "from": "ICN",
+    "to": "ICN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "DHVAN902",
-    "from": "PUS",
-    "to": "TAE",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F103",
-    "from": "GMP",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F107",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F107",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F107",
-    "from": "PUS",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F107B",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F107B",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F107B",
-    "from": "PUS",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F1101",
+    "flightNumber": "F1129",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F1109",
+    "flightNumber": "F1129B",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F1109",
-    "from": "ICN",
-    "to": "NRT",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F1121",
-    "from": "ICN",
-    "to": "NRT",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F1151",
@@ -3332,49 +2975,49 @@
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F115A",
-    "from": "CJU",
-    "to": "CJU",
+    "flightNumber": "F1155",
+    "from": "PUS",
+    "to": "PUS",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F115A",
-    "from": "CJU",
-    "to": "TAE)",
+    "flightNumber": "F1163",
+    "from": "PUS",
+    "to": "PUS",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F115A",
-    "from": "TAE",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F115F",
-    "from": "GMP",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F1165",
+    "flightNumber": "F1181",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F119A",
+    "flightNumber": "F1183",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1187",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "F119",
     "from": "GMP",
     "to": "TAE",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F119A",
+    "flightNumber": "F119",
     "from": "TAE",
     "to": "GMP",
     "observationCount": 1,
@@ -3384,190 +3027,330 @@
     "flightNumber": "F1201",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F1201A",
+    "flightNumber": "F1203",
     "from": "ICN",
     "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F125",
+    "from": "GMP",
+    "to": "CJU",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "F125",
     "from": "GMP",
     "to": "GMP",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F129",
     "from": "GMP",
-    "to": "CJU",
+    "to": "GMP",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F1305",
+    "flightNumber": "F1303",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F1307",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F131C",
-    "from": "GMP",
-    "to": "GMP)",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1315",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F131A",
+    "from": "GMP",
+    "to": "TAE",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F131A",
+    "from": "TAE",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F1325",
     "from": "GMP",
     "to": "KIX",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F137",
-    "from": "GMP",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F1391",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F1395",
-    "from": "ICN",
-    "to": "KIX",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F1395",
+    "flightNumber": "F1325",
     "from": "KIX",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F1401",
-    "from": "ICN",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F1403",
-    "from": "ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "flightNumber": "F1351",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F1451",
+    "flightNumber": "F1353",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1355",
     "from": "PUS",
     "to": "PUS",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F1471",
+    "flightNumber": "F1355A",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F137",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1391",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F139A",
+    "from": "GMP",
+    "to": "CJU",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "F139A",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1401",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "F1405",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1407",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1451",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1501",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1503",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1513",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F151A",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1551",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F1601",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F1611",
+    "flightNumber": "F1615",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1617",
+    "from": "GCR ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1621",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F1703",
+    "from": "ICN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F1721",
     "from": "ICN",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "F1801",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F1801A",
+    "flightNumber": "F1823",
     "from": "ICN",
     "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F187",
+    "from": "CJU",
+    "to": "CJU",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "F2103",
     "from": "ICN",
     "to": "MNL",
-    "observationCount": 2,
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "F2103",
     "from": "MNL",
     "to": "ICN",
-    "observationCount": 4,
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F2103B",
+    "flightNumber": "F2103A",
     "from": "ICN",
     "to": "MNL",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F2103B",
+    "flightNumber": "F2103A",
     "from": "MNL",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F2107",
-    "from": "CRK",
+    "flightNumber": "F2103A",
+    "from": "PUS",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2113",
+    "from": "CEB",
     "to": "ICN",
     "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F2107",
+    "flightNumber": "F2113",
     "from": "ICN",
-    "to": "CRK",
-    "observationCount": 4,
+    "to": "CEB",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "F2125A",
+    "from": "ICN",
+    "to": "TAG",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2125A",
+    "from": "PUS",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2125A",
+    "from": "TAG",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F2157",
@@ -3584,780 +3367,920 @@
     "lastSeenMonth": "2026-11"
   },
   {
+    "flightNumber": "F2157B",
+    "from": "TAG",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "F2163C",
+    "from": "MNL",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2163C",
+    "from": "PUS",
+    "to": "MNL",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2201",
+    "from": "HAN",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2201",
+    "from": "ICN",
+    "to": "HAN",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2211",
+    "from": "DAD",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2211",
+    "from": "ICN",
+    "to": "DAD",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2217",
+    "from": "DAD",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2217",
+    "from": "ICN",
+    "to": "DAD",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
+  },
+  {
     "flightNumber": "F2303",
     "from": "CXR",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F2303",
     "from": "ICN",
     "to": "CXR",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F2315",
     "from": "ICN",
     "to": "PQC",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F2315",
     "from": "PQC",
     "to": "ICN",
     "observationCount": 4,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F2401",
     "from": "ICN",
     "to": "VTE",
     "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F2401",
     "from": "VTE",
     "to": "ICN",
     "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2515",
+    "from": "CNX",
+    "to": "ICN",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F2503C",
+    "flightNumber": "F2551",
     "from": "BKK",
     "to": "PUS",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F2603B",
+    "flightNumber": "F2551",
+    "from": "PUS",
+    "to": "BKK",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2551C",
+    "from": "BKK",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2551C",
+    "from": "PUS",
+    "to": "BKK",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2605",
     "from": "BKI",
     "to": "ICN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F2603B",
+    "flightNumber": "F2605",
     "from": "ICN",
     "to": "BKI",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F2623",
-    "from": "ICN",
-    "to": "SIN",
-    "observationCount": 4,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F2623",
-    "from": "PUS",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "flightNumber": "F2623A",
+    "from": "ICN",
+    "to": "SIN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F2623",
+    "flightNumber": "F2623A",
     "from": "SIN",
     "to": "ICN",
     "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2623B",
+    "from": "ICN",
+    "to": "SIN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2623B",
+    "from": "SIN",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F2641",
+    "from": "PUS",
+    "to": "SIN",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F2623",
+    "flightNumber": "F2641",
     "from": "SIN",
     "to": "PUS",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F2623B",
+    "flightNumber": "F3217",
     "from": "ICN",
-    "to": "SIN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "to": "SPN",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F2623B",
-    "from": "SIN",
+    "flightNumber": "F3217",
+    "from": "SPN",
     "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F507",
     "from": "PUS",
     "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F509A",
-    "from": "PUS",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F511C",
-    "from": "PUS",
-    "to": "CJU",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F5203",
-    "from": "ICN",
+    "flightNumber": "F5303A",
+    "from": "DPS",
     "to": "ICN",
     "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F5303A",
+    "from": "ICN",
+    "to": "DPS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F5303B",
     "from": "DPS",
     "to": "ICN",
     "observationCount": 4,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F5303B",
     "from": "ICN",
     "to": "DPS",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F6001B",
+    "flightNumber": "F5303C",
+    "from": "DPS",
+    "to": "ICN",
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F5303C",
+    "from": "ICN",
+    "to": "DPS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F6001",
     "from": "ICN",
     "to": "MFM",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F6001B",
+    "flightNumber": "F6001",
     "from": "MFM",
     "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F6013",
+    "from": "HKG",
+    "to": "ICN",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "F6013",
+    "from": "ICN",
+    "to": "HKG",
     "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "F6101",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 1,
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "F6151",
     "from": "PUS",
     "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F6163",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F6255",
+    "from": "PUS",
+    "to": "PUS",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "F8351",
     "from": "PUS",
     "to": "PUS",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F8401",
+    "flightNumber": "F8407",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 1,
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F8407",
+    "from": "ICN",
+    "to": "TAO",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "F8501",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F8503",
-    "from": "GCCU ICN",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F8503",
-    "from": "GCR ICN",
-    "to": "ICN",
+    "flightNumber": "F8651A",
+    "from": "PUS",
+    "to": "KWL",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F8905A",
+    "flightNumber": "F8903",
     "from": "ICN",
     "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F904",
-    "from": "PUS",
-    "to": "PUS)",
-    "observationCount": 1,
+    "flightNumber": "F8903",
+    "from": "ICN",
+    "to": "YNJ",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F907",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F907",
-    "from": "PUS",
-    "to": "SIN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F907",
-    "from": "SIN",
-    "to": "ICN",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "F907C",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F907G",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "F907G",
+    "flightNumber": "F904B",
     "from": "PUS",
     "to": "GMP",
     "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "F907G",
+    "flightNumber": "F907",
+    "from": "GMP",
+    "to": "PUS",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F907",
+    "from": "PUS",
+    "to": "GMP",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F907",
     "from": "PUS",
     "to": "SIN",
     "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "F907G",
+    "flightNumber": "F907",
     "from": "SIN",
     "to": "PUS",
     "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F907E",
+    "from": "PUS",
+    "to": "TAG",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "F907E",
+    "from": "TAG",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "VANVAN204",
+    "from": "GMP",
+    "to": "CJJ",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "VANVAN206",
     "from": "GMP",
     "to": "CJJ",
-    "observationCount": 3,
+    "observationCount": 4,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "VANVAN221",
+    "from": "CJJ",
+    "to": "GMP",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "VANVAN252",
     "from": "GMP",
     "to": "CJJ",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "VANVAN260",
     "from": "GMP",
     "to": "CJJ",
-    "observationCount": 3,
+    "observationCount": 4,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "VANVAN272",
+    "from": "GMP",
+    "to": "CJJ",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "VANVAN282",
+    "from": "GMP",
+    "to": "CJJ",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "VANVAN293",
+    "from": "PUS",
+    "to": "TAE",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "VANVAN712",
     "from": "CJJ",
     "to": "GMP",
-    "observationCount": 6,
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "VANVAN712\ub3d9\uacc4",
+    "from": "CJJ",
+    "to": "GMP",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "VANVAN712\ud558\uacc4",
     "from": "CJJ",
     "to": "GMP",
-    "observationCount": 2,
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "VANVAN715",
-    "from": "GMP",
-    "to": "CJJ",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-10"
   },
   {
     "flightNumber": "YP0101",
     "from": "ICN",
     "to": "LAX",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 48,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0102",
     "from": "LAX",
     "to": "ICN",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 80,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0102",
     "from": "LAX",
     "to": "LAX",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 5,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "YP0103",
     "from": "ICN",
     "to": "LAX",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0104",
     "from": "LAX",
     "to": "ICN",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 22,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0111",
     "from": "ICN",
     "to": "SFO",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 31,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0112",
     "from": "SFO",
     "to": "ICN",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "YP0114",
-    "from": "SFO",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 58,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0131",
     "from": "ICN",
     "to": "EWR",
-    "observationCount": 11,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 38,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0132",
     "from": "EWR",
     "to": "ICN",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 101,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0135",
     "from": "ICN",
     "to": "IAD",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0136",
     "from": "IAD",
     "to": "ICN",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 48,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0151",
     "from": "ICN",
     "to": "HNL",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 11,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0152",
     "from": "HNL",
     "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 20,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0601",
+    "from": "ICN",
+    "to": "BKK",
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0602",
+    "from": "BKK",
+    "to": "ICN",
+    "observationCount": 35,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0651",
+    "from": "ICN",
+    "to": "SGN",
+    "observationCount": 9,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0652",
+    "from": "SGN",
+    "to": "ICN",
+    "observationCount": 14,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0731",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 35,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0732",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "YP0733",
-    "from": "ICN",
-    "to": "NRT",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "YP0734",
-    "from": "NRT",
-    "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 35,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP0735",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "YP0736",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "YP0751",
+    "from": "ICN",
+    "to": "CTS",
+    "observationCount": 6,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0752",
+    "from": "CTS",
+    "to": "ICN",
+    "observationCount": 6,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0801",
+    "from": "ICN",
+    "to": "HKG",
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0802",
+    "from": "HKG",
+    "to": "ICN",
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0823",
+    "from": "ICN",
+    "to": "NGB",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "YP0824",
+    "from": "NGB",
+    "to": "ICN",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "YP1322",
     "from": "EWR",
     "to": "ICN",
-    "observationCount": 3,
+    "observationCount": 5,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "ZE0135",
-    "from": "ICN",
-    "to": "ALA",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0136",
-    "from": "ALA",
+    "flightNumber": "YP5272",
+    "from": "BKK",
     "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0201",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0202",
     "from": "CJU",
     "to": "GMP",
     "observationCount": 19,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0203",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 6,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0204",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0205",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 20,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0206",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 17,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0207",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 20,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0208",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0209",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0210",
-    "from": "CJJ",
-    "to": "GMP",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0210",
-    "from": "CJU",
-    "to": "CJJ",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0210",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0211",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0212",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 7,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0213",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 24,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0214",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 7,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0215",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0216",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 10,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0217",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0218",
     "from": "CJU",
     "to": "GMP",
     "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0219",
     "from": "GMP",
     "to": "CJU",
     "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0220",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0221",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 20,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0222",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 20,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0223",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 22,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 10,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0224",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 23,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0225",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 10,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0226",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 11,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 7,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0227",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0228",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0229",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0230",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0231",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0232",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0233",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 11,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0235",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0252",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0260",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 11,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0261",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0265",
-    "from": "GMP",
-    "to": "CJU",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0266",
-    "from": "CJU",
-    "to": "GMP",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 9,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0271",
     "from": "GMP",
     "to": "CJU",
     "observationCount": 14,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0271",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
@@ -4365,13 +4288,20 @@
     "from": "CJU",
     "to": "GMP",
     "observationCount": 17,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0273",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 19,
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0273",
+    "from": "GMP",
+    "to": "GMP",
+    "observationCount": 1,
     "lastSeenMonth": "2026-11"
   },
   {
@@ -4379,63 +4309,63 @@
     "from": "CJU",
     "to": "GMP",
     "observationCount": 23,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0275",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0276",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0277",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 20,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0278",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 20,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0281",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0282",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0283",
     "from": "GMP",
     "to": "CJU",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 23,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0284",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 17,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 24,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0285",
@@ -4448,407 +4378,379 @@
     "flightNumber": "ZE0286",
     "from": "CJU",
     "to": "GMP",
-    "observationCount": 1,
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0291",
-    "from": "GMP",
-    "to": "PUS",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
   },
   {
     "flightNumber": "ZE0292",
     "from": "PUS",
     "to": "GMP",
-    "observationCount": 21,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 42,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0293",
     "from": "GMP",
     "to": "PUS",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 23,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0307F",
     "from": "TAE",
     "to": "PUS",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0308F",
-    "from": "PUS",
-    "to": "TAE",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0351",
     "from": "TAE",
     "to": "DYG",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0352",
     "from": "DYG",
     "to": "TAE",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0511",
     "from": "ICN",
     "to": "BKK",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0512",
     "from": "BKK",
     "to": "ICN",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 28,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0517",
     "from": "ICN",
     "to": "CNX",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0518",
     "from": "CNX",
     "to": "ICN",
-    "observationCount": 20,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 30,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0535",
     "from": "ICN",
     "to": "MDC",
-    "observationCount": 24,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 33,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0536",
     "from": "MDC",
     "to": "ICN",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0561",
     "from": "ICN",
     "to": "CXR",
-    "observationCount": 21,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 37,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0562",
     "from": "CXR",
     "to": "ICN",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 22,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0563",
+    "from": "ICN",
+    "to": "CXR",
+    "observationCount": 2,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0564",
+    "from": "CXR",
+    "to": "ICN",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0581",
     "from": "ICN",
     "to": "PQC",
-    "observationCount": 23,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0582",
     "from": "PQC",
     "to": "ICN",
-    "observationCount": 41,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 30,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0593",
     "from": "ICN",
     "to": "DAD",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 27,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0594",
     "from": "DAD",
     "to": "ICN",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0601",
     "from": "ICN",
     "to": "NRT",
     "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0602",
     "from": "NRT",
     "to": "ICN",
     "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0603",
     "from": "ICN",
     "to": "NRT",
     "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0604",
     "from": "NRT",
     "to": "ICN",
     "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0605",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 21,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0606",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 18,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 21,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0607",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0608",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0609",
     "from": "ICN",
     "to": "NRT",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0610",
     "from": "NRT",
     "to": "ICN",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0611",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0612",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0613",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 17,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0614",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 17,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0615",
     "from": "ICN",
     "to": "KIX",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0616",
     "from": "KIX",
     "to": "ICN",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 18,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0621",
     "from": "ICN",
     "to": "CTS",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0622",
     "from": "CTS",
     "to": "ICN",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0623",
     "from": "ICN",
     "to": "CTS",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0624",
     "from": "CTS",
     "to": "ICN",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0625",
     "from": "ICN",
     "to": "CTS",
-    "observationCount": 24,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0626",
     "from": "CTS",
     "to": "ICN",
-    "observationCount": 24,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0627",
-    "from": "ICN",
-    "to": "CTS",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0628",
-    "from": "CTS",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0631",
     "from": "ICN",
     "to": "OKA",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 11,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0632",
     "from": "OKA",
     "to": "ICN",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 11,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0633",
     "from": "ICN",
     "to": "OKA",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0634",
     "from": "OKA",
     "to": "ICN",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0643",
-    "from": "ICN",
-    "to": "FUK",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0644",
-    "from": "FUK",
-    "to": "ICN",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0645",
     "from": "ICN",
     "to": "FUK",
     "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0646",
     "from": "FUK",
     "to": "ICN",
     "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0647",
     "from": "ICN",
     "to": "FUK",
-    "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 9,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0648",
     "from": "FUK",
     "to": "ICN",
-    "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 9,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0649",
     "from": "ICN",
     "to": "FUK",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0650",
     "from": "FUK",
     "to": "ICN",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0651",
     "from": "ICN",
     "to": "KOJ",
-    "observationCount": 5,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0652",
     "from": "KOJ",
     "to": "ICN",
-    "observationCount": 5,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0671",
@@ -4865,101 +4767,101 @@
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "ZE0691",
-    "from": "CJU",
-    "to": "PVG",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0692",
-    "from": "PVG",
-    "to": "CJU",
-    "observationCount": 11,
-    "lastSeenMonth": "2026-10"
-  },
-  {
     "flightNumber": "ZE0711",
     "from": "CJJ",
     "to": "CJU",
-    "observationCount": 21,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0712",
     "from": "CJU",
     "to": "CJJ",
     "observationCount": 17,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0713",
     "from": "CJJ",
     "to": "CJU",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 10,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0714",
     "from": "CJU",
     "to": "CJJ",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 9,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0715",
     "from": "CJJ",
     "to": "CJU",
-    "observationCount": 23,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0716",
     "from": "CJU",
     "to": "CJJ",
-    "observationCount": 24,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0717",
     "from": "CJJ",
     "to": "CJU",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 19,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0718",
     "from": "CJU",
     "to": "CJJ",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 22,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0751",
     "from": "CJJ",
     "to": "DYG",
-    "observationCount": 9,
+    "observationCount": 4,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0752",
     "from": "DYG",
     "to": "CJJ",
-    "observationCount": 9,
+    "observationCount": 4,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0781",
     "from": "CJJ",
     "to": "TPE",
-    "observationCount": 36,
+    "observationCount": 29,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0782",
+    "from": "ICN",
+    "to": "CJJ",
+    "observationCount": 4,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0782",
     "from": "TPE",
     "to": "CJJ",
-    "observationCount": 36,
+    "observationCount": 25,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0782",
+    "from": "TPE",
+    "to": "ICN",
+    "observationCount": 4,
     "lastSeenMonth": "2026-11"
   },
   {
@@ -4967,461 +4869,370 @@
     "from": "ICN",
     "to": "YNT",
     "observationCount": 15,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0817A",
-    "from": "ICN",
-    "to": "YNT",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0818",
     "from": "YNT",
     "to": "ICN",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0819",
-    "from": "ICN",
-    "to": "YNT",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0820",
-    "from": "YNT",
-    "to": "ICN",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 15,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0821",
     "from": "CJJ",
     "to": "PVG",
-    "observationCount": 10,
+    "observationCount": 22,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0822",
+    "from": "ICN",
+    "to": "CJJ",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0822",
     "from": "PVG",
     "to": "CJJ",
-    "observationCount": 10,
+    "observationCount": 20,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0822",
+    "from": "PVG",
+    "to": "ICN",
+    "observationCount": 2,
     "lastSeenMonth": "2026-11"
   },
   {
-    "flightNumber": "ZE0831",
+    "flightNumber": "ZE0827",
     "from": "CJJ",
-    "to": "YNJ",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "to": "XMN",
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "ZE0832",
-    "from": "YNJ",
+    "flightNumber": "ZE0828",
+    "from": "XMN",
     "to": "CJJ",
     "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0853",
     "from": "ICN",
     "to": "CGO",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0854",
     "from": "CGO",
     "to": "ICN",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 3,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0861",
     "from": "ICN",
     "to": "HKG",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0862",
     "from": "HKG",
     "to": "ICN",
-    "observationCount": 19,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 30,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0871",
     "from": "ICN",
     "to": "PVG",
-    "observationCount": 34,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 31,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0872",
     "from": "PVG",
     "to": "ICN",
-    "observationCount": 34,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 31,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0881",
     "from": "ICN",
     "to": "TPE",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 6,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0882",
     "from": "TPE",
     "to": "ICN",
-    "observationCount": 7,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 6,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0885",
     "from": "CJU",
     "to": "TPE",
-    "observationCount": 36,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 30,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0886",
     "from": "TPE",
     "to": "CJU",
-    "observationCount": 36,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 30,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0887",
     "from": "GMP",
     "to": "TSA",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0888",
     "from": "TSA",
     "to": "GMP",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0891",
     "from": "ICN",
     "to": "XMN",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0892",
     "from": "XMN",
     "to": "ICN",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0901",
-    "from": "PUS",
-    "to": "CJU",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0902",
-    "from": "CJU",
-    "to": "PUS",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0913",
     "from": "PUS",
     "to": "KIX",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0914",
     "from": "KIX",
     "to": "PUS",
-    "observationCount": 13,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 17,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0915",
     "from": "PUS",
     "to": "KIX",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0916",
     "from": "KIX",
     "to": "PUS",
-    "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0917",
     "from": "PUS",
     "to": "CNX",
-    "observationCount": 10,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0918",
     "from": "CNX",
     "to": "PUS",
-    "observationCount": 15,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 31,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0921",
     "from": "PUS",
     "to": "HKG",
-    "observationCount": 5,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 22,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0922",
     "from": "HKG",
     "to": "PUS",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0935",
-    "from": "PUS",
-    "to": "ALA",
-    "observationCount": 1,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0936",
-    "from": "ALA",
-    "to": "PUS",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0941",
     "from": "PUS",
     "to": "FUK",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0941A",
-    "from": "PUS",
-    "to": "FUK",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0942",
     "from": "FUK",
     "to": "PUS",
-    "observationCount": 8,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 13,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0943",
     "from": "PUS",
     "to": "FUK",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0944",
     "from": "FUK",
     "to": "PUS",
-    "observationCount": 9,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0945",
-    "from": "PUS",
-    "to": "FUK",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0946",
-    "from": "FUK",
-    "to": "PUS",
-    "observationCount": 3,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0951",
     "from": "PUS",
     "to": "CTS",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0952",
     "from": "CTS",
     "to": "PUS",
-    "observationCount": 14,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 16,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0963",
     "from": "PUS",
     "to": "OKA",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0964",
     "from": "OKA",
     "to": "PUS",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 12,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0967",
     "from": "PUS",
     "to": "KMJ",
-    "observationCount": 11,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0968",
     "from": "KMJ",
     "to": "PUS",
-    "observationCount": 11,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 8,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0975",
     "from": "PUS",
     "to": "XMN",
-    "observationCount": 3,
+    "observationCount": 5,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE0976",
     "from": "XMN",
     "to": "PUS",
-    "observationCount": 3,
+    "observationCount": 5,
     "lastSeenMonth": "2026-11"
+  },
+  {
+    "flightNumber": "ZE0977",
+    "from": "PUS",
+    "to": "HGH",
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
+  },
+  {
+    "flightNumber": "ZE0978",
+    "from": "HGH",
+    "to": "PUS",
+    "observationCount": 5,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0981",
     "from": "PUS",
     "to": "PQC",
     "observationCount": 12,
-    "lastSeenMonth": "2026-11"
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0982",
     "from": "PQC",
     "to": "PUS",
-    "observationCount": 17,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 20,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0983",
     "from": "PUS",
     "to": "TPE",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 24,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0984",
     "from": "TPE",
     "to": "PUS",
-    "observationCount": 16,
-    "lastSeenMonth": "2026-11"
-  },
-  {
-    "flightNumber": "ZE0985",
-    "from": "PUS",
-    "to": "YNJ",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0986",
-    "from": "YNJ",
-    "to": "PUS",
-    "observationCount": 4,
-    "lastSeenMonth": "2026-10"
+    "observationCount": 24,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0987",
     "from": "PUS",
     "to": "TPE",
-    "observationCount": 19,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 25,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE0988",
     "from": "TPE",
     "to": "PUS",
-    "observationCount": 19,
-    "lastSeenMonth": "2026-11"
+    "observationCount": 25,
+    "lastSeenMonth": "2026-12"
   },
   {
-    "flightNumber": "ZE0989",
-    "from": "PUS",
-    "to": "TPE",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE0990",
-    "from": "TPE",
-    "to": "PUS",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE8571",
+    "flightNumber": "ZE5135",
     "from": "ICN",
-    "to": "NGB",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE8572",
-    "from": "NGB",
-    "to": "ICN",
-    "observationCount": 2,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE8813",
-    "from": "ICN",
-    "to": "TPE",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
-  },
-  {
-    "flightNumber": "ZE8814",
-    "from": "TPE",
-    "to": "ICN",
-    "observationCount": 6,
-    "lastSeenMonth": "2026-10"
+    "to": "BKK",
+    "observationCount": 1,
+    "lastSeenMonth": "2026-12"
   },
   {
     "flightNumber": "ZE9125",
     "from": "PUS",
     "to": "TXN",
-    "observationCount": 3,
+    "observationCount": 5,
     "lastSeenMonth": "2026-11"
   },
   {
     "flightNumber": "ZE9126",
     "from": "TXN",
     "to": "PUS",
-    "observationCount": 3,
+    "observationCount": 5,
     "lastSeenMonth": "2026-11"
   }
 ]
