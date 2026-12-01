@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "53790d7fb3d786b4",
-  "generatedAt": "2026-11-01T11:29:38.607719+00:00",
-  "sha256": "2e5df228ab1eaf57f862758300a8043c98fd448668cdaafe58d16517c0325a90",
-  "byteSize": 39907328,
-  "recordCount": 386695,
+  "dataVersion": "e71cd5ab490ea421",
+  "generatedAt": "2026-12-01T20:55:54.689590+00:00",
+  "sha256": "076f89f2a9a13c6aaf956637cae1281fa524343261b0c54511ffcada31614685",
+  "byteSize": 40316928,
+  "recordCount": 390589,
   "sqliteURL": "https://raw.githubusercontent.com/haanjhp/flight-route-data/main/dist/routes.sqlite"
 }

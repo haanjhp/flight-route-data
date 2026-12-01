@@ -1,13 +1,13 @@
 {
   "routes.csv": {
     "url": "https://vrs-standing-data.adsb.lol/routes.csv",
-    "etag": "W/\"6ab02a77-1214367\"",
-    "lastModified": "Sun, 20 Sep 2026 18:48:23 GMT"
+    "etag": "W/\"6b0ea5c4-125d916\"",
+    "lastModified": "Tue, 01 Dec 2026 10:47:32 GMT"
   },
   "airports.csv": {
     "url": "https://vrs-standing-data.adsb.lol/airports.csv",
-    "etag": "W/\"6ab02a82-261c1f\"",
-    "lastModified": "Sun, 20 Sep 2026 18:48:34 GMT"
+    "etag": "W/\"6b0ea5c2-261c2f\"",
+    "lastModified": "Tue, 01 Dec 2026 10:47:30 GMT"
   },
   "airlines.csv": {
     "url": "https://raw.githubusercontent.com/vradarserver/standing-data/main/airlines/schema-01/airlines.csv",
